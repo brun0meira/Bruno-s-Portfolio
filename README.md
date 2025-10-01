@@ -1,2 +1,1 @@
-# Bruno-s-Portfolio
-📙 Bruno's Portfolio | Time Line
+Visit [this link](https://personal-portfolio-sigma-three.vercel.app/) for my latest portfolio update
